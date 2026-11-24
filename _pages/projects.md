@@ -28,7 +28,7 @@ author_profile: true
 <article class="rp-entry">
 <a href="/projects/world-models/"><img class="rp-entry-image" src="/images/research/world-models-thumb.webp" loading="lazy" alt="Navigation scene from the mechanism-adaptation experiments"></a>
 
-  <p class="rp-kicker">Ph.D. thesis · World models</p>
+  <p class="rp-kicker">Ph.D. thesis · AAAI-27 Doctoral Consortium</p>
   <h2><a href="/projects/world-models/">Local Adaptation under Structural Shift</a></h2>
   <p>Updating a learned world model when one part of its environment changes—starting from evidence of which mechanism changed, then deciding how much to revise.</p>
   <div class="rp-project-link-row"><a href="/projects/world-models/">Project ↗</a></div>
@@ -50,6 +50,24 @@ author_profile: true
   <h2><a href="/projects/target-emergence/">Target Emergence under Grouped Nuisance</a></h2>
   <p>Some information appears only after observations are combined. We develop acquisition strategies that use nuisance-cancelling bundles to recover targets a singleton rule overlooks.</p>
   <div class="rp-project-link-row"><a href="/projects/target-emergence/">Project ↗</a></div>
+</article>
+
+<h2 class="rp-section-label">Neural forecasting and AI evaluation</h2>
+
+<article class="rp-entry">
+  <a href="/projects/neural-forecasting/"><img class="rp-entry-image" src="/images/research/neural-calibration.webp" loading="lazy" alt="Date pairs favoring diverse reaches for velocity decoding and neural forecasting"></a>
+  <p class="rp-kicker">Neuroscience · MAIN 2026 Best Poster Award</p>
+  <h2><a href="/projects/neural-forecasting/">Forecasting Neural Activity Across Recording Days</a></h2>
+  <p>Four reaches in different directions helped a model recover from changes in motor cortex recordings across days. Our follow-up measures how much an earlier recording adds as more trials become available on the new day.</p>
+  <div class="rp-project-link-row"><a href="/projects/neural-forecasting/">Project ↗</a></div>
+</article>
+
+<article class="rp-entry">
+  <a href="/projects/ai-reviewers/"><img class="rp-entry-image" src="/images/research/reviewer-protocols.webp" loading="lazy" alt="Lowest soundness ratings under four review forms"></a>
+  <p class="rp-kicker">AI evaluation · Peer review</p>
+  <h2><a href="/projects/ai-reviewers/">How the Review Form Changes AI Scores</a></h2>
+  <p>Asking an AI reviewer to label the severity of each weakness changed how it scored the same papers. We also tested how the choice of human reviewers changes the benchmark for calling a model harsh.</p>
+  <div class="rp-project-link-row"><a href="/projects/ai-reviewers/">Project ↗</a></div>
 </article>
 
 <h2 class="rp-section-label">Applied research</h2>

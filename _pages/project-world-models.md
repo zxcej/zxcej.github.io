@@ -25,6 +25,6 @@ author_profile: true
 <figcaption>Navigation environment used in the mechanism-adaptation research.</figcaption>
 </figure>
 
-<p class="rp-pub"><strong>Dissertation:</strong> <em>Identifiable Mechanism-Factored World Models for Local Adaptation under Structural Shift</em>. Supervisor: Prof. Yassine Yaakoubi, Concordia University.</p>
+<p class="rp-pub"><strong>Dissertation:</strong> <em>Identifiable Mechanism-Factored World Models for Local Adaptation under Structural Shift</em>. Supervisor: Prof. Yassine Yaakoubi, Concordia University. Selected for the <a href="https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/">AAAI-27 Doctoral Consortium</a>.</p>
 
 </div>

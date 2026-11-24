@@ -13,6 +13,8 @@ Before my Ph.D., I completed a Master of Computer Science at Concordia and McGil
 
 ## News
 
+- **Nov 2026**: Selected for the [AAAI-27 Doctoral Consortium](https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/) for my [dissertation on world-model adaptation](/projects/world-models/).
+- **Oct 2026**: Received the **UNIQUE Neuro-AI Best Poster Award (PhD level)** at MAIN 2026 for [our work on recovery from representational drift](/projects/neural-forecasting/).
 - **Jul 2026**: Two papers were accepted at IEEE AIDIST 2026.
 - **Mar 2026**: Started a Mitacs Accelerate internship with Aéroport AI.
 - **Feb 2026**: Presented MAGnet at SPIE Medical Imaging 2026 in Vancouver.
