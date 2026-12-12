@@ -6,7 +6,7 @@ author_profile: true
 excerpt: "Can a world model repair a local change while preserving predictions that still work? We test what the model can relearn when some update directions are protected."
 ---
 
-<link rel="stylesheet" href="/assets/css/research.css">
+<link rel="stylesheet" href="/assets/css/research.css?v={{ site.time | date: '%s' }}">
 <div class="research-detail rp-study">
 <a class="rp-back" href="/projects/">← Projects</a>
 <p class="rp-kicker">Ph.D. research · AAAI-27 Doctoral Consortium</p>

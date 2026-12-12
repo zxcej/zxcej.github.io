@@ -6,7 +6,7 @@ author_profile: true
 excerpt: "RankCut characterizes the cheapest selection that can survive resource losses under group capacities. We test it on electric-vehicle charging and satellite downlink reservations."
 ---
 
-<link rel="stylesheet" href="/assets/css/research.css">
+<link rel="stylesheet" href="/assets/css/research.css?v={{ site.time | date: '%s' }}">
 <div class="research-detail rp-study">
 <a class="rp-back" href="/projects/">← Projects</a>
 <p class="rp-kicker">Combinatorial optimization · CPAIOR 2027 manuscript</p>
@@ -33,7 +33,7 @@ excerpt: "RankCut characterizes the cheapest selection that can survive resource
   </div>
   <p class="rank-result" role="status" aria-atomic="true"></p>
 </div>
-<script src="/assets/js/rankcut.js" defer></script>
+<script src="/assets/js/rankcut.js?v={{ site.time | date: '%s' }}" defer></script>
 
 <p><strong>Five is optimal at unit prices.</strong> With four items or fewer, the two least stocked groups hold at most two items between them. Two losses can empty both groups, leaving at most one unit of supply.</p>
 
