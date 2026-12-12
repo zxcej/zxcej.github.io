@@ -14,15 +14,15 @@ excerpt: "Can a world model repair a local change while preserving predictions t
 
 <h2 id="hard-protection">When Does Hard Protection Prevent World-Model Repair?</h2>
 <p class="study-byline"><strong>Xiang Chen Zhu</strong> and Yassine Yaakoubi · CPAL 2027 manuscript</p>
-<p>Hard protection blocks changes along the parameter directions that most affect predictions we want to preserve. We tested whether the model could still adapt without them.</p>
-<p>Across nine world-model architectures in a navigation environment, a fitted update corrected <strong>87%</strong> of the prediction error in the changed region. Removing its component along the protected directions left only <strong>13%</strong> corrected. When we trained again with those directions blocked from the start, the models corrected <strong>85%</strong>.</p>
+<p>Across nine world-model architectures, a fitted update corrected <strong>87%</strong> of the prediction error in the changed region. Deleting the protected component left <strong>13%</strong> corrected. Retraining with those directions blocked from the start corrected <strong>85%</strong>.</p>
 
 <figure class="rp-figure study-chart">
 <a href="/images/research/world-model-repair.svg"><img src="/images/research/world-model-repair.svg" width="600" height="274" alt="Prediction error corrected in the changed region. Fitted update 87%, after deletion 13%, retraining with the same directions blocked 85%."></a>
 <figcaption>We measured error on held-out transitions in the changed region. Both training runs started from the same checkpoint and used the same penalty for changing predictions elsewhere.</figcaption>
 </figure>
 
-<p>Deleting part of an update tells us which directions the optimizer used. Retraining asks whether it could find another way to make the repair. In these experiments the models recovered almost all of the original improvement through other directions.</p>
+<p>In our navigation task, we identified the parameter directions that most affect predictions outside the changed region. Hard protection prevents the optimizer from moving along those directions.</p>
+<p>Deleting part of a fitted update tells us which directions the optimizer used. Retraining asks whether it could find another way to make the repair. Here the models recovered almost all of the original improvement through other directions.</p>
 
 <h3>Which directions matter?</h3>
 <p>In a one-block predictor, we blocked the 35% of directions to which old predictions were most sensitive. Adam then made almost no repair. Under a random constraint of the same dimension, it corrected 81% of the error. A second-order solver recovered some accuracy under the original constraint, but required much larger parameter changes than training with the penalty alone.</p>
