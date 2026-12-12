@@ -9,7 +9,7 @@ author_profile: true
 
 **What Is History Worth? Past Recordings and Within-Day Structure in Neural Forecasting**<br>
 **Xiang Chen Zhu**, Diaa Azzam, Yassine Yaakoubi<br>
-*[AAAI-27 NeuroAI 2.0 Workshop](https://neuroai-multimodal-workshop.github.io/) · Accepted for poster presentation (non-archival short paper)* · [Project](/projects/neural-forecasting/)
+*Accepted at the [AAAI-27 NeuroAI 2.0 Workshop](https://neuroai-multimodal-workshop.github.io/)* · [Project](/projects/neural-forecasting/)
 
 **[MAGnet: Synthesis of CT Images from MRI Data with Guided Segmentation Masks](https://doi.org/10.1117/12.3086114)**<br>
 **Xiang Chen Zhu**, Aloys Portafaix, Giles Michael Cheers, Susanne Mayer-Wagner, Thomas Fevens<br>
@@ -25,7 +25,16 @@ Omid Reza Heidari, Sahar Chaari, Omar Abdelhedi, Diaa Azzam, Manar Hamed, **Xian
 
 ## Manuscripts
 
+**When Does Hard Protection Prevent World-Model Repair?**<br>
+**Xiang Chen Zhu**, Yassine Yaakoubi<br>
+*CPAL 2027* · [Project](/projects/world-models/)
+
+**Rank Cuts for Fault-Tolerant Selection with Group Capacities**<br>
+**Xiang Chen Zhu**, Yassine Yaakoubi<br>
+*CPAIOR 2027*
+
 **Measuring Harshness Can Create It: Reference and Protocol Effects in Evaluating AI Reviewers**<br>
+**Xiang Chen Zhu**, Yassine Yaakoubi<br>
 *Under review at the AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists* · [Project](/projects/ai-reviewers/)
 
 **Which Units May Update a Shared Representation? Directional Capacity versus Task Diversity**<br>

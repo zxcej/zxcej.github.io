@@ -56,7 +56,7 @@ author_profile: true
 
 <article class="rp-entry">
   <a href="/projects/neural-forecasting/"><img class="rp-entry-image" src="/images/research/history-40ms.webp" loading="lazy" alt="Improvement from an earlier recording at 40 ms, by monkey and number of calibration trials"></a>
-  <p class="rp-kicker">AAAI-27 NeuroAI 2.0 Workshop · Accepted poster</p>
+  <p class="rp-kicker">Accepted at the AAAI-27 NeuroAI 2.0 Workshop</p>
   <h2><a href="/projects/neural-forecasting/">What Is History Worth? Past Recordings and Within-Day Structure in Neural Forecasting</a></h2>
   <p>With four calibration trials, an earlier recording reduced mean forecast error by a further 1.3–1.6% over pooling neurons recorded that day. By 32 trials, the extra gain was at most 0.12%.</p>
   <div class="rp-project-link-row"><a href="/projects/neural-forecasting/">Project ↗</a><a href="/projects/neural-forecasting/#main-2026">MAIN 2026 Best Poster ↗</a></div>

@@ -13,7 +13,7 @@ Before my Ph.D., I completed a Master of Computer Science at Concordia and McGil
 
 ## News
 
-- **Dec 2026**: Our short paper [What Is History Worth?](/projects/neural-forecasting/) was accepted for a poster presentation at the [AAAI-27 NeuroAI 2.0 Workshop](https://neuroai-multimodal-workshop.github.io/).
+- **Dec 2026**: Our paper [What Is History Worth?](/projects/neural-forecasting/) was accepted at the [AAAI-27 NeuroAI 2.0 Workshop](https://neuroai-multimodal-workshop.github.io/).
 - **Nov 2026**: Selected for the [AAAI-27 Doctoral Consortium](https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/) for my [dissertation on world-model adaptation](/projects/world-models/).
 - **Oct 2026**: Received the **UNIQUE Neuro-AI Best Poster Award (PhD level)** at MAIN 2026 for [our work on recovery from representational drift](/projects/neural-forecasting/#main-2026).
 - **Jul 2026**: Two papers were accepted at IEEE AIDIST 2026.

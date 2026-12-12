@@ -9,7 +9,7 @@ excerpt: "Across 27 recording days, the value of an earlier neural recording fel
 <link rel="stylesheet" href="/assets/css/research.css">
 <div class="research-detail rp-history">
 <p class="history-authors"><strong>Xiang Chen Zhu</strong>, Diaa Azzam and Yassine Yaakoubi · Concordia University</p>
-<p class="history-venue"><a href="https://neuroai-multimodal-workshop.github.io/">AAAI-27 NeuroAI 2.0 Workshop</a> · Montréal, February 22, 2027<br>Non-archival short paper accepted for in-person poster presentation</p>
+<p class="history-venue">Accepted at the <a href="https://neuroai-multimodal-workshop.github.io/">AAAI-27 NeuroAI 2.0 Workshop</a> · Montréal, February 2027</p>
 
 <p class="rp-lead">How much does a past recording help once we use what neurons have in common today? We compared forecasts across 27 recording days in four monkeys. With <strong>four calibration trials</strong>, an earlier recording reduced mean forecast error by a further <strong>1.3–1.6%</strong>. With <strong>32 trials</strong>, the average reduction was at most <strong>0.12%</strong>.</p>
 
