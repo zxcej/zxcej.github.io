@@ -55,11 +55,11 @@ author_profile: true
 <h2 class="rp-section-label">Neural forecasting and AI evaluation</h2>
 
 <article class="rp-entry">
-  <a href="/projects/neural-forecasting/"><img class="rp-entry-image" src="/images/research/neural-calibration.webp" loading="lazy" alt="Date pairs favoring diverse reaches for velocity decoding and neural forecasting"></a>
-  <p class="rp-kicker">Neuroscience · MAIN 2026 Best Poster Award</p>
-  <h2><a href="/projects/neural-forecasting/">Forecasting Neural Activity Across Recording Days</a></h2>
-  <p>Four reaches in different directions helped a model recover from changes in motor cortex recordings across days. Our follow-up measures how much an earlier recording adds as more trials become available on the new day.</p>
-  <div class="rp-project-link-row"><a href="/projects/neural-forecasting/">Project ↗</a></div>
+  <a href="/projects/neural-forecasting/"><img class="rp-entry-image" src="/images/research/history-40ms.webp" loading="lazy" alt="Improvement from an earlier recording at 40 ms, by monkey and number of calibration trials"></a>
+  <p class="rp-kicker">AAAI-27 NeuroAI 2.0 Workshop · Accepted poster</p>
+  <h2><a href="/projects/neural-forecasting/">What Is History Worth? Past Recordings and Within-Day Structure in Neural Forecasting</a></h2>
+  <p>With four calibration trials, an earlier recording reduced mean forecast error by a further 1.3–1.6% over pooling neurons recorded that day. By 32 trials, the extra gain was at most 0.12%.</p>
+  <div class="rp-project-link-row"><a href="/projects/neural-forecasting/">Project ↗</a><a href="/projects/neural-forecasting/#main-2026">MAIN 2026 Best Poster ↗</a></div>
 </article>
 
 <article class="rp-entry">

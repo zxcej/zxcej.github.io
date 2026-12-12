@@ -33,3 +33,24 @@
 .research-portfolio .rp-entry-image{display:block;float:left;width:205px;max-height:145px;object-fit:contain;border:1px solid #e2e8ee;border-radius:6px;background:#fff;margin:1px 24px 10px 0}
 .research-portfolio .rp-entry h2{margin-top:0}
 @media(max-width:750px){.research-portfolio .rp-entry-image{float:none;width:100%;max-width:380px;max-height:220px;margin:0 0 17px}}
+
+/* Neural forecasting figures use panels from the paper at their original aspect ratios. */
+.rp-history .history-authors {margin:0 0 .28em;font-size:.96em}
+.rp-history .history-venue {font-size:.88em;line-height:1.6;border-bottom:1px solid var(--rp-rule);padding-bottom:1em;margin:0 0 1.1em}
+.rp-history .history-panels,.rp-history .history-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.rp-history .history-panels {grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem}
+.rp-history .rp-figure {display:block;min-width:0}
+.rp-history .rp-figure img {margin:0}
+.rp-history .rp-figure a {display:block;min-width:0;cursor:zoom-in}
+.rp-history .rp-figure figcaption {color:#50637a}
+.rp-history .history-pair figure {margin:0;display:grid;grid-template-rows:auto auto 1fr;align-content:start}
+.rp-history .history-pair h3 {font-size:.94em;margin:0 0 .6em}
+.rp-history .history-pair img {aspect-ratio:1.26;object-fit:contain}
+.rp-history .history-mice {max-width:30rem}
+.rp-history #main-2026 {padding-top:1em;border-top:1px solid var(--rp-rule);scroll-margin-top:5em}
+@media(max-width:1100px) {
+  .rp-history .history-panels {grid-template-columns:minmax(0,1fr);max-width:21rem;margin:auto;gap:.7rem}
+}
+@media(max-width:680px) {
+  .rp-history .history-pair {grid-template-columns:minmax(0,1fr);max-width:21rem;margin:auto}
+}
