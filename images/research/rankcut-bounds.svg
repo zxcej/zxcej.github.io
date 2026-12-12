@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Cases proved optimal or infeasible before branching</title>
+  <desc id="desc">RankCut versus ordered loss on JPL electric-vehicle charging cases, 242 versus 204 of 242. On SOHO satellite downlink cases, the linear-size rank formulation proved 66 versus 49 of 72.</desc>
+  <rect width="600" height="320" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23394e">
+    <g font-weight="bold" font-size="22">
+      <text x="22" y="36">JPL · EV charging</text>
+      <text x="22" y="187">SOHO · Satellite downlinks</text>
+    </g>
+    <path d="M22 150H578" stroke="#dce4ea"/>
+    <g fill="#eaf0f4">
+      <rect x="168" y="56" width="300" height="27"/>
+      <rect x="168" y="97" width="300" height="27"/>
+      <rect x="168" y="207" width="300" height="27"/>
+      <rect x="168" y="248" width="300" height="27"/>
+    </g>
+    <!-- Each pair spans 0 to 100% of the cases in that dataset. -->
+    <rect x="168" y="56" width="300" height="27" fill="#087d78"/>
+    <rect x="168" y="97" width="252.893" height="27" fill="#59748f"/>
+    <rect x="168" y="207" width="275" height="27" fill="#087d78"/>
+    <rect x="168" y="248" width="204.167" height="27" fill="#59748f"/>
+    <g font-size="20">
+      <text x="22" y="77">RankCut</text>
+      <text x="22" y="118">Ordered loss</text>
+      <text x="22" y="228">RankCut</text>
+      <text x="22" y="269">Ordered loss</text>
+      <g text-anchor="end" font-weight="bold">
+        <text x="578" y="77">242 / 242</text>
+        <text x="578" y="118">204 / 242</text>
+        <text x="578" y="228">66 / 72</text>
+        <text x="578" y="269">49 / 72</text>
+      </g>
+    </g>
+    <text x="318" y="304" fill="#475e74" font-size="18" text-anchor="middle">Share of cases certified at the root</text>
+  </g>
+</svg>

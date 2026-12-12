@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 274" width="600" height="274" role="img" aria-labelledby="title desc">
+  <title id="title">Prediction error corrected in the changed region</title>
+  <desc id="desc">Across nine world-model architectures, the fitted update corrected 87 percent, deletion left 13 percent corrected and retraining with the protected directions excluded corrected 85 percent.</desc>
+  <rect width="600" height="274" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23394e">
+    <text x="24" y="29" font-size="21" font-weight="bold">Prediction error corrected</text>
+    <path d="M80 50H581 M80 130H581" stroke="#dce4ea" stroke-dasharray="5 4"/>
+    <path d="M80 210H581" stroke="#9cafbd"/>
+    <g font-size="18" fill="#475e74" text-anchor="end">
+      <text x="67" y="56">100%</text>
+      <text x="67" y="136">50%</text>
+      <text x="67" y="216">0%</text>
+    </g>
+    <!-- The full scale is 160 units. All bars share a zero baseline. -->
+    <path d="M110 210V70.8h102V210Z" fill="#345d88"/>
+    <path d="M279 210V189.2h102V210Z" fill="#c76a38"/>
+    <path d="M448 210V74h102V210Z" fill="#087d78"/>
+    <g font-size="28" font-weight="bold" text-anchor="middle" fill="white">
+      <text x="161" y="107">87%</text>
+      <text x="330" y="179" fill="#a0441c">13%</text>
+      <text x="499" y="110">85%</text>
+    </g>
+    <g font-size="20" text-anchor="middle">
+      <text x="161" y="241">Fitted update</text>
+      <text x="330" y="241">After deletion</text>
+      <text x="499" y="241">Retrained</text>
+    </g>
+  </g>
+</svg>

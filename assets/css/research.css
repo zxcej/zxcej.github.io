@@ -54,3 +54,38 @@
 @media(max-width:680px) {
   .rp-history .history-pair {grid-template-columns:minmax(0,1fr);max-width:21rem;margin:auto}
 }
+
+/* World-model repair and RankCut */
+.rp-study .study-byline {font-size:.91em;margin:.4em 0 1em}
+.rp-study #hard-protection {scroll-margin-top:5rem}
+.rp-study .rp-figure {display:block;max-width:640px;margin:1.25em auto}
+.rp-study .rp-figure img {margin:0}
+.rp-study .study-chart a {display:block;cursor:zoom-in}
+.rp-study .study-scene {max-width:350px}
+.rp-study .rp-figure figcaption {color:#52677a}
+.rp-study .rank-demo {font-size:.92em;margin:1.25em 0;padding:1em;border:1px solid var(--rp-rule);border-radius:5px}
+.rank-demo [hidden],.rank-demo[hidden] {display:none}
+.rank-demo #loss-guide {margin:0 0 .6em;line-height:1.5}
+.rank-demo button {font:inherit;font-weight:600;color:#24517b;background:white;border:1px solid #a8bbc8;
+  border-radius:5px;min-height:44px;padding:.3em .7em;cursor:pointer;touch-action:manipulation}
+.rank-demo button:focus-visible {outline:3px solid #d19040;outline-offset:2px}
+.rank-demo button:hover:not(:disabled) {border-color:#235c85}
+.rank-demo button:disabled {cursor:default}
+.rank-demo .rank-actions {display:flex;align-items:center;justify-content:space-between;gap:.3em;flex-wrap:wrap}
+.rank-demo [data-plan][aria-pressed=true] {background:#284e70;border-color:#284e70;color:white}
+.rank-demo [data-restore] {color:inherit;background:none;border-color:transparent;font-weight:normal;text-decoration:underline}
+.rank-demo .rank-groups {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55em;margin:1em auto;text-align:center}
+.rank-demo [data-group] {color:#243c53;background:#f3f7fa;border-radius:4px;padding:.65em 0}
+.rank-demo [data-group] div {display:flex;align-items:center;justify-content:center;gap:.4em;min-height:44px;margin-top:.45em}
+.rank-demo [data-group] button {padding:0;min-width:44px;border-radius:50%;color:#066661;border:1.5px solid #408e8a;background:#e3f4f0}
+.rank-demo [data-group] button[aria-pressed=true] {background:#fbe9df;border-color:#bc6535;color:#8d3818;text-decoration:line-through 2px}
+.rank-demo .rank-result {margin:0;padding:.65em .35em;color:#075951;background:#e3f4f0;text-align:center;font-weight:600;line-height:1.5}
+.rank-demo .rank-result[data-met=false] {background:#fbe9df;color:#8d3818}
+@media(max-width:455px) {
+  .rp-study .rank-demo {padding:.7em}
+  .rank-demo .rank-groups {gap:.35em}
+  .rank-demo [data-group] div {flex-direction:column;min-height:96px}
+  .rank-demo button {padding:.25em .5em}
+}
+html[data-theme=dark] .rp-study {--rp-ink:#f1f5f9;--rp-text:#d5e2ed;--rp-muted:#b3c4d2;--rp-rule:#465867}
+html[data-theme=dark] .rp-study .rp-figure figcaption,html[data-theme=dark] .rp-study .rp-back {color:#b9cddd}

@@ -27,11 +27,11 @@ Omid Reza Heidari, Sahar Chaari, Omar Abdelhedi, Diaa Azzam, Manar Hamed, **Xian
 
 **When Does Hard Protection Prevent World-Model Repair?**<br>
 **Xiang Chen Zhu**, Yassine Yaakoubi<br>
-*CPAL 2027* · [Project](/projects/world-models/)
+*CPAL 2027* · [Project](/projects/world-models/#hard-protection)
 
 **Rank Cuts for Fault-Tolerant Selection with Group Capacities**<br>
 **Xiang Chen Zhu**, Yassine Yaakoubi<br>
-*CPAIOR 2027*
+*CPAIOR 2027* · [Project](/projects/rankcut/)
 
 **Measuring Harshness Can Create It: Reference and Protocol Effects in Evaluating AI Reviewers**<br>
 **Xiang Chen Zhu**, Yassine Yaakoubi<br>

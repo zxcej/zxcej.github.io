@@ -26,12 +26,19 @@ author_profile: true
 <h2 class="rp-section-label">Learning and decision-making</h2>
 
 <article class="rp-entry">
-<a href="/projects/world-models/"><img class="rp-entry-image" src="/images/research/world-models-thumb.webp" loading="lazy" alt="Navigation scene from the mechanism-adaptation experiments"></a>
-
+  <a href="/projects/world-models/"><img class="rp-entry-image" src="/images/research/world-model-repair.svg" loading="lazy" alt="Error corrected by fitting, deleting part of an update and retraining"></a>
   <p class="rp-kicker">Ph.D. thesis · AAAI-27 Doctoral Consortium</p>
   <h2><a href="/projects/world-models/">Local Adaptation under Structural Shift</a></h2>
-  <p>Updating a learned world model when one part of its environment changes—starting from evidence of which mechanism changed, then deciding how much to revise.</p>
-  <div class="rp-project-link-row"><a href="/projects/world-models/">Project ↗</a></div>
+  <p>Can a world model adapt without disturbing its other predictions? Removing protected directions from a fitted update left 13% of the error corrected. Retraining with those directions blocked corrected 85%.</p>
+  <div class="rp-project-link-row"><a href="/projects/world-models/">Project ↗</a><a href="/projects/world-models/#hard-protection">CPAL 2027 results ↗</a></div>
+</article>
+
+<article class="rp-entry">
+  <a href="/projects/rankcut/"><img class="rp-entry-image" src="/images/research/rankcut-bounds.svg" loading="lazy" alt="Root proofs on JPL charging and SOHO downlink instances"></a>
+  <p class="rp-kicker">Combinatorial optimization · CPAIOR 2027 manuscript</p>
+  <h2><a href="/projects/rankcut/">Rank Cuts for Fault-Tolerant Selection with Group Capacities</a></h2>
+  <p>Where should we place spares to survive any two losses? Try a five-item example, then see how RankCut certified all 242 electric-vehicle charging cases that remained after screening.</p>
+  <div class="rp-project-link-row"><a href="/projects/rankcut/">Project ↗</a></div>
 </article>
 
 <article class="rp-entry">
